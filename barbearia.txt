@@ -1,0 +1,5 @@
+Aba para mostrar os cabelereiros
+pedir o cliente para escolher um deles 
+mostrar os horarios disponiveis 
+selecionar o corte ou barba etc
+confirmar corte
